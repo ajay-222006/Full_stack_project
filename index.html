@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Experience The Grill, where cooking meets craft. Reserve your table today." />
+<meta property="og:title" content="The Grill | Fine Dining" />
+<meta property="og:description" content="Explore our menu, reserve your table, and enjoy elegant atmosphere." />
+<meta property="og:image" content="assets/logo.png" />
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet" />
+<link
+  href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap"
+  rel="stylesheet"
+/>
+<title>The Grill | Fine Dining</title>
+<link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+  rel="stylesheet"
+/>
+<link href="css/custom.css" rel="stylesheet" />
+</head>
+<body class="bg-main">
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-navbar fixed-top shadow">
+    <div class="container">
+      <a href="#hero" class="navbar-brand d-flex align-items-center">
+        <img src="assets/logo.png" alt="The Grill Logo" style="height:45px;width:45px;margin-right:12px;" />
+        <span class="fw-bold fs-2 stylish-logo">The Grill</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="navbarCollapse" class="collapse navbar-collapse justify-content-end">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn btn-outline-light ms-3" id="toggleDarkMode" aria-label="Toggle dark mode">
+          <span id="darkIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+<section id="hero" class="hero-section position-relative d-flex align-items-center justify-content-center">
+  <img src="assets/hero.jpeg" alt="Hero background" class="hero-bg-image" />
+  <div class="container text-center hero-content position-relative">
+    <img src="assets/logo.png" alt="The Grill Logo" class="hero-logo mb-3" />
+    <h1 class="display-3 fw-bold text-light mb-3 stylish-logo">The Grill</h1>
+    <p class="lead text-light mb-4">Where Cooking Meets Craft</p>
+    <div>
+      <a href="#contact" class="btn btn-primary btn-lg me-3">Reserve Table</a>
+      <a href="#menu" class="btn btn-outline-light btn-lg">View Menu</a>
+    </div>
+    <span id="todaysSpecial" class="badge bg-warning fs-5 shadow-sm d-none mt-4">Today’s Special: Fire-Grilled Ribeye</span>
+  </div>
+</section>
+
+
+
+  <!-- About Section -->
+  <section id="about" class="py-5 section-bg-light">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3 text-main">About The Grill</h2>
+          <p class="mb-3 text-secondary">
+            Embrace bold flavors at The Grill. We champion the art of grilling, celebrating the finest cuts, freshest ingredients, and authentic techniques.
+          </p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="assets/restaurant.jpeg" alt="Restaurant interior" class="rounded img-fluid shadow" style="object-fit: cover; width: 95%; max-width: 420px; height: 270px;" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section (12 items) in Carousel -->
+  <section id="menu" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-main text-center mb-4">Menu Highlights</h2>
+      <div id="menuCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <!-- Each carousel-item has 3 menu cards -->
+          <div class="carousel-item active">
+            <div class="d-flex gap-4 justify-content-center flex-wrap">
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu1.jpeg" class="card-img-top" alt="Fire-Grilled Ribeye" />
+                <div class="card-body">
+                  <h5 class="card-title">Fire-Grilled Ribeye</h5>
+                  <p class="card-text text-secondary">12oz prime ribeye with herb butter.</p>
+                </div>
+              </div>
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu2.jpeg" class="card-img-top" alt="Smoked Brisket" />
+                <div class="card-body">
+                  <h5 class="card-title">Smoked Brisket</h5>
+                  <p class="card-text text-secondary">Slow smoked, served with house sauce.</p>
+                </div>
+              </div>
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu3.jpeg" class="card-img-top" alt="Grilled Vegetable Platter" />
+                <div class="card-body">
+                  <h5 class="card-title">Grilled Vegetable Platter</h5>
+                  <p class="card-text text-secondary">Seasonal grilled vegetables with garlic sauce.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex gap-4 justify-content-center flex-wrap">
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu4.jpeg" class="card-img-top" alt="BBQ Chicken" />
+                <div class="card-body">
+                  <h5 class="card-title">BBQ Chicken</h5>
+                  <p class="card-text text-secondary">Juicy half chicken with smoky BBQ glaze.</p>
+                </div>
+              </div>
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu5.jpeg" class="card-img-top" alt="Classic Caesar Salad" />
+                <div class="card-body">
+                  <h5 class="card-title">Classic Caesar Salad</h5>
+                  <p class="card-text text-secondary">Romaine, parmesan, croutons, house dressing.</p>
+                </div>
+              </div>
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu6.jpeg" class="card-img-top" alt="Seafood Skewers" />
+                <div class="card-body">
+                  <h5 class="card-title">Seafood Skewers</h5>
+                  <p class="card-text text-secondary">Shrimp, scallops, and veggies with lemon aioli.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex gap-4 justify-content-center flex-wrap">
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu7.jpeg" class="card-img-top" alt="Grilled Salmon" />
+                <div class="card-body">
+                  <h5 class="card-title">Grilled Salmon</h5>
+                  <p class="card-text text-secondary">Fresh Atlantic salmon with dill sauce.</p>
+                </div>
+              </div>
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu8.jpeg" class="card-img-top" alt="Stuffed Portobello" />
+                <div class="card-body">
+                  <h5 class="card-title">Stuffed Portobello</h5>
+                  <p class="card-text text-secondary">With spinach, cheese, and herbs.</p>
+                </div>
+              </div>
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu9.jpeg" class="card-img-top" alt="Pulled Pork Sandwich" />
+                <div class="card-body">
+                  <h5 class="card-title">Pulled Pork Sandwich</h5>
+                  <p class="card-text text-secondary">Smoky pork on toasted bun with slaw.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex gap-4 justify-content-center flex-wrap">
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu10.jpeg" class="card-img-top" alt="Mac & Cheese" />
+                <div class="card-body">
+                  <h5 class="card-title">Mac & Cheese</h5>
+                  <p class="card-text text-secondary">Creamy blend of cheeses with smoked bacon.</p>
+                </div>
+              </div>
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu11.jpeg" class="card-img-top" alt="Fire Roasted Corn" />
+                <div class="card-body">
+                  <h5 class="card-title">Fire Roasted Corn</h5>
+                  <p class="card-text text-secondary">Served with chili lime butter.</p>
+                </div>
+              </div>
+              <div class="card menu-card shadow-sm">
+                <img src="assets/menu12.jpeg" class="card-img-top" alt="Chocolate Lava Cake" />
+                <div class="card-body">
+                  <h5 class="card-title">Chocolate Lava Cake</h5>
+                  <p class="card-text text-secondary">Molten chocolate with vanilla ice cream.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Controls for Menu Carousel -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#menuCarousel" data-bs-slide="prev" aria-label="Previous menu items">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#menuCarousel" data-bs-slide="next" aria-label="Next menu items">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-5 section-bg-light">
+    <div class="container">
+      <h2 class="fw-bold text-main text-center mb-4">Gallery</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-3">
+          <img src="assets/gallery1.jpeg" class="gallery-img rounded w-100" alt="Table setting" data-bs-toggle="modal" data-bs-target="#lightboxModal" data-img="assets/gallery1.jpeg" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="assets/gallery2.jpeg" class="gallery-img rounded w-100" alt="Chef at kitchen" data-bs-toggle="modal" data-bs-target="#lightboxModal" data-img="assets/gallery2.jpeg" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="assets/gallery3.jpeg" class="gallery-img rounded w-100" alt="Dish closeup" data-bs-toggle="modal" data-bs-target="#lightboxModal" data-img="assets/gallery3.jpeg" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="assets/gallery4.jpeg" class="gallery-img rounded w-100" alt="Dining room" data-bs-toggle="modal" data-bs-target="#lightboxModal" data-img="assets/gallery4.jpeg" />
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="lightboxModal" tabindex="-1" aria-labelledby="lightboxLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-transparent border-0">
+          <img src="" alt="Gallery expanded" class="w-100 rounded" id="lightboxImg" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section with sliding carousel -->
+  <section id="testimonials" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-main text-center mb-4">Testimonials</h2>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="8000">
+        <div class="carousel-inner">
+          <!-- Each testimonial is a carousel item -->
+          <div class="carousel-item active">
+            <div class="testimonial p-4 bg-light rounded mx-auto text-center" style="max-width: 600px;">
+              <blockquote class="mb-3">
+                “The Grill consistently delivers unparalleled taste and service. A must-visit destination!”
+              </blockquote>
+              <div class="fw-bold text-main">Sarah M.</div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="testimonial p-4 bg-light rounded mx-auto text-center" style="max-width: 600px;">
+              <blockquote class="mb-3">
+                “Bold flavors, perfect atmosphere, and impeccable staff. The Grill sets the gold standard for grilling!” 
+              </blockquote>
+              <div class="fw-bold text-main">James K.</div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="testimonial p-4 bg-light rounded mx-auto text-center" style="max-width: 600px;">
+              <blockquote class="mb-3">
+                “Every dish is a masterpiece. Unforgettable experience every time I visit.” 
+              </blockquote>
+              <div class="fw-bold text-main">Linda V.</div>
+            </div>
+          </div>
+        </div>
+        <!-- Carousel controls for testimonials -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" aria-label="Previous testimonial">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" aria-label="Next testimonial">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location -->
+  <section id="contact" class="py-5 section-bg-light">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-6">
+          <h2 class="fw-bold text-main mb-3">Contact Us</h2>
+          <form id="contactForm" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name*</label>
+              <input type="text" class="form-control" id="name" name="name" required minlength="2" maxlength="40" />
+              <div class="invalid-feedback">Please enter your name (2-40 characters).</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email*</label>
+              <input type="email" class="form-control" id="email" name="email" required />
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone</label>
+              <input type="tel" class="form-control" id="phone" name="phone" minlength="6" maxlength="20" />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message*</label>
+              <textarea class="form-control" id="message" name="message" rows="3" required minlength="10" maxlength="300"></textarea>
+              <div class="invalid-feedback">Message should be 10–300 characters.</div>
+            </div>
+            <button type="submit" class="btn btn-main w-100 mt-2">Send Message</button>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <h2 class="fw-bold text-main mb-3">Find Us</h2>
+          <p class="mb-1 text-secondary">
+            <span class="fw-bold">Address:</span> 101 Market Avenue, New York, NY 10100<br />
+            <span class="fw-bold">Phone:</span> +1 (555) 123-4567<br />
+            <span class="fw-bold">Email:</span> thegrill@gmail.com
+          </p>
+          <div class="ratio ratio-16x9 rounded shadow mb-3">
+            <iframe
+              src="https://www.google.com/maps?q=40.7128,-74.0060&z=15&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              title="The Grill Location"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navbar text-light py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div>
+        <span class="me-2">Connect:</span>
+        <a href="#" class="text-light me-2" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light me-2" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light me-2" aria-label="X"><i class="bi bi-twitter"></i></a>
+      </div>
+      <div>
+        <span class="d-inline d-md-none"><br /></span>
+        <span>Open Hours: Mon-Sat 11am – 11pm | Sun 11am – 9pm</span>
+      </div>
+      <div class="mt-2 mt-md-0">&copy; 2025 The Grill. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css"
+  />
+</body>
+</html>
